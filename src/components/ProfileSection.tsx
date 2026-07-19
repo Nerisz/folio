@@ -11,7 +11,7 @@ export function ProfileSection({ className }: ProfileSectionProps) {
   return (
     <aside
       className={cn(
-        "sticky top-24 flex flex-col items-center gap-6 pt-24 text-center animate-fade-up",
+        "sticky top-8 flex flex-col items-center gap-6 pt-8 text-center animate-fade-up md:top-24 md:pt-24",
         className,
       )}
     >
