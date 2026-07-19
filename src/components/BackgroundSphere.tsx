@@ -78,14 +78,14 @@ export function BackgroundSphere() {
       data-active="false"
       className="pointer-events-none fixed inset-0 z-0 h-full w-full overflow-hidden [--mx:50%] [--my:42%] [--sx:0px] [--sy:0px]"
     >
-      <div className="bg-cursor-glow absolute inset-0 opacity-40 md:opacity-20" />
+      <div className="bg-cursor-glow absolute inset-0 opacity-40 md:opacity-35" />
 
-      <div className="bg-cursor-blob absolute size-48 -translate-x-1/2 -translate-y-1/2 rounded-full bg-teal-400/35 blur-3xl opacity-40 md:size-36 md:bg-teal-400/20 md:opacity-20" />
+      <div className="bg-cursor-blob absolute size-48 -translate-x-1/2 -translate-y-1/2 rounded-full bg-teal-400/35 blur-3xl opacity-40 md:size-36 md:bg-teal-400/30 md:opacity-35" />
 
-      <div className="absolute inset-0 opacity-40 md:opacity-20">
+      <div className="absolute inset-0 opacity-40 md:opacity-50">
         <div className="bg-sphere-stage absolute left-1/2 top-[38%] size-[min(115vw,780px)] md:top-[42%] md:size-[min(88vw,720px)]">
           <div
-            className={`absolute inset-0 rounded-full bg-teal-500/25 blur-3xl md:bg-teal-500/15 ${reducedMotion ? "" : "animate-sphere-breathe"}`}
+            className={`absolute inset-0 rounded-full bg-teal-500/25 blur-3xl md:bg-teal-500/30 ${reducedMotion ? "" : "animate-sphere-breathe"}`}
           />
 
           <svg
