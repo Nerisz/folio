@@ -39,7 +39,7 @@ export const socialLinks: SocialLink[] = [
 export const ctaLinks: CtaLink[] = [
   {
     label: "Enviar mensagem",
-    href: "https://wa.me/5513996650092?text=Olá!%20Vi%20seu%20portfólio...",
+    href: "https://wa.me/5513996650092?text=Ol%C3%A1,%20Guilherme!",
     emoji: "💬",
   },
 ];
