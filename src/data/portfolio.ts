@@ -25,7 +25,7 @@ export type Project = {
 export const profile = {
   name: "Guilherme Neris",
   role: "Desenvolvedor Mobile & Full-stack",
-  tagline: "Eu crio produtos e jogos mobile",
+  tagline: "Eu crio produtos e jogos para celular",
   avatarSrc: "/profile.png",
   avatarAlt: "Foto de perfil de Guilherme Neris",
 };
@@ -84,7 +84,7 @@ export const projects: Project[] = [
     description:
       "Este exato portfólio! Layout assimétrico e foco em conversão.",
     href: "#",
-    githubUrl: "https://github.com/poggostudios/folio",
+    githubUrl: "https://github.com/Nerisz/folio",
     imageSrc: "/projects/folio.svg",
     stacks: ["Next.js", "Tailwind", "TypeScript", "Impeccable"],
   },

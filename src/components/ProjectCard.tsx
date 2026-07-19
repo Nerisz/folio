@@ -11,6 +11,9 @@ type ProjectCardProps = {
   className?: string;
 };
 
+/** Slot visual: 48–64px; sizes/quality cobrem retina 2x–3x */
+const LOGO_DISPLAY_PX = 64;
+
 export function ProjectCard({ project, className }: ProjectCardProps) {
   return (
     <article
@@ -39,9 +42,9 @@ export function ProjectCard({ project, className }: ProjectCardProps) {
             <a
               href={project.href}
               className={cn(
-                "relative aspect-square w-12 shrink-0 overflow-hidden rounded-xl ring-1 ring-teal-400/20",
-                "sm:w-14 md:w-16",
-                "transition-transform duration-300 ease-in-out group-hover:scale-[1.03]",
+                "relative shrink-0 overflow-hidden rounded-xl ring-1 ring-teal-400/20",
+                "size-12 sm:size-14 md:size-16",
+                "transition-transform duration-300 ease-in-out group-hover:scale-[1.1]",
                 "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400",
                 project.id === "muvuca" && "bg-[#5b2d8e]",
                 project.id === "gym-app-system" && "bg-black",
@@ -50,11 +53,14 @@ export function ProjectCard({ project, className }: ProjectCardProps) {
               <Image
                 src={project.imageSrc}
                 alt={`Logo de ${project.title}`}
-                fill
-                sizes="(max-width: 640px) 48px, (max-width: 768px) 56px, 64px"
+                width={LOGO_DISPLAY_PX * 3}
+                height={LOGO_DISPLAY_PX * 3}
+                quality={95}
+                sizes="(max-width: 640px) 96px, (max-width: 768px) 112px, 128px"
+                unoptimized={project.imageSrc.endsWith(".svg")}
                 className={cn(
-                  "h-full w-full object-cover object-center",
-                  project.id === "muvuca" && "scale-[1.15]",
+                  "size-full object-cover object-center",
+                  project.id === "gym-app-system" && "scale-90 object-contain",
                 )}
               />
             </a>
